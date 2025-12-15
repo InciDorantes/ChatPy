@@ -1,0 +1,127 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hola",
+        "hi",
+        "buen día",
+        "que onda",
+        "hola chatbot",
+        "hey"
+      ],
+      "responses": [
+        "¡Hola! ¿Qué te gustaría saber del CV?",
+        "Hola, ¿quieres conocer la experiencia, estudios o habilidades?",
+        "Hey, ¿En que puedo ayudarte"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns":  [
+        "gracias",
+        "adios",
+        "nos vemos",
+        "bye",
+        "hasta luego"
+      ],
+      "responses": [
+        "¡Hasta luego!",
+        "Fue un gusto ayudarte.",
+        "Bye, ten un excelente día"
+      ]
+    },
+    {
+      "tag": "Experiencia",
+      "patterns": [
+        "¿Cuál es su experiencia?",
+        "dime su experiencia laboral",
+        "¿dónde ha trabajado?",
+        "experiencia del candidato",
+        "que proyectos ha hecho"
+      ],
+      "responses": [
+        "Tiene experiencia en análisis de datos, desarrollo de software y automatización con inteligencia artificial.",
+        "Ha trabajado en proyectos de machine learning, dashboards y automatización de procesos."
+      ]
+    },
+    {
+      "tag": "educacion",
+      "patterns": [
+        "¿qué estudios tiene?",
+        "formación académica",
+        "qué estudió",
+        "nivel de estudios"
+      ],
+      "responses": [
+        "Cuenta con estudios universitarios de ingeniería",
+        "Tiene formación adicional en IA, Python y desarrollo web."
+      ]
+    },
+    {
+      "tag": "habilidades",
+      "patterns": [
+        "¿qué habilidades tiene?",
+        "skills de inci",
+        "en qué es bueno",
+        "habilidades técnicas"
+      ],
+      "responses": [
+        "Posee habilidades en Python, Django, SQL, análisis de datos, machine learning y APIs.",
+        "Es fuerte en automatización, procesamiento de información y desarrollo full-stack."
+      ]
+    },
+    {
+      "tag": "contacto",
+      "patterns": [
+        "¿cómo lo contacto?",
+        "tiene correo",
+        "dame su información de contacto",
+        "correo del candidato"
+      ],
+      "responses": [
+        "Puedes contactarlo a través de su correo profesional incidorantes@gmail.com",
+        "Sus datos de contacto están disponibles en su CV."
+      ]
+    },
+    {
+      "tag": "resumen",
+      "patterns": [
+        "resumen del cv",
+        "perfil profesional",
+        "dame una breve descripción del candidato",
+        "¿quién es?"
+      ],
+      "responses":  [
+        "Es un profesional con experiencia en análisis de datos, desarrollo web e integración de IA, enfocado en soluciones automatizadas.",
+        "Su perfil combina habilidades técnicas y de gestión, con enfoque en eficiencia y transformación digital."
+      ]
+    },
+    {
+      "tag": "logros",
+      "patterns": [
+        "qué logros tiene",
+        "principales logros",
+        "que ha conseguido",
+        "algún logro importante"
+      ],
+      "responses": [
+        "Ha desarrollado sistemas automatizados que reducen tiempos operativos hasta en un 90%.",
+        "Implementó soluciones basadas en IA que optimizaron procesos clave en diversas áreas."
+      ]
+    },
+    {
+      "tag": "nose",
+      "patterns": [
+        "no se qué poner",
+        "ehhh",
+        "????",
+        "no entiendo"
+      ],
+      "responses": [
+        "No entendí muy bien, ¿quieres saber su experiencia, estudios, habilidades o contacto?",
+        "¿Puedes reformular tu pregunta?"
+      ]
+    }
+  ]
+}
