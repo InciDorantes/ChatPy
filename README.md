@@ -41,20 +41,20 @@ ChatPy/<br>
 
 ## Instalación y uso
 
-# 1. Clona el repositorio
+### 1. Clona el repositorio
 git clone https://github.com/InciDorantes/ChatPy.git
 cd ChatPy
 
-# 2. Instala las dependencias
+### 2. Instala las dependencias
 pip install torch nltk
 
-# 3. (Opcional) Re-entrena el modelo
+### 3. (Opcional) Re-entrena el modelo
 python train.py
 
-# 4. Ejecuta el chatbot
+### 4. Ejecuta el chatbot
 python chat.py
 
-# 5. Para salir, escribe:
+### 5. Para salir, escribe:
 quite
 
 ---
