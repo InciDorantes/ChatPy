@@ -29,13 +29,13 @@ usando NLTK. Responde preguntas basándose en intenciones predefinidas
 
 ## Estructura del proyecto
 
-ChatPy/
-├── intents.json       # Intenciones, patrones y respuestas del chatbot
-├── model.py           # Arquitectura de la red neuronal (NeuralNet)
-├── nltk_utils.py      # Tokenización y Bag of Words
-├── train.py           # Entrenamiento del modelo
-├── chat.py            # Archivo principal — ejecuta el chatbot
-└── data.pth           # Modelo entrenado (pesos guardados)
+ChatPy/<br>
+├── intents.json       # Intenciones, patrones y respuestas del chatbot<br>
+├── model.py           # Arquitectura de la red neuronal (NeuralNet)<br>
+├── nltk_utils.py      # Tokenización y Bag of Words<br>
+├── train.py           # Entrenamiento del modelo<br>
+├── chat.py            # Archivo principal — ejecuta el chatbot<br>
+└── data.pth           # Modelo entrenado (pesos guardados)<br>
 
 ---
 
